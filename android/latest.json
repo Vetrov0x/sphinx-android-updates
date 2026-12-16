@@ -1,6 +1,7 @@
 {
-  "versionCode": 78,
-  "versionName": "0.7.13",
-  "bytes": 53613495,
-  "sha256": "fcc04ddf175ac703c1cf1734f4748a97668d15aa97b13a1f0e931ac44b08eb86"
+  "versionCode": 81,
+  "versionName": "0.7.14",
+  "bytes": 53629879,
+  "sha256": "01cab9ef760565c502e2a5f46941536a51159a1598bcb99e0df7fbf12dd9f920",
+  "rollout": 25
 }
