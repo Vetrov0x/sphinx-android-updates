@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.4",
-  "file": "sphinx-windows7-20261217-026.zip",
-  "bytes": 16342551,
-  "sha256": "a544d84df81d0d798c360f7486f0fcc625ef8bc63fc540ab360a9155b501f891",
+  "versionName": "0.2.5",
+  "file": "sphinx-windows7-20261218-027.zip",
+  "bytes": 16351214,
+  "sha256": "dad69dbeee482a9a0b5a35a9e9b272587a83999642a0504fb108aa32cb95a76e",
   "platform": "windows7",
   "arch": "x86"
 }
